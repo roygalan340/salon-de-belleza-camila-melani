@@ -24,5 +24,18 @@
     ],
     "botones": [],
     "plantilla": "Minimalista",
-    "cloudflare_url": "https://salon-de-belleza-camila-melani.pages.dev"
+    "cloudflare_url": "https://salon-de-belleza-camila-melani.pages.dev",
+    "colores_personalizados": {
+        "fondo": "",
+        "fondo_tarjeta": "",
+        "botones": "",
+        "whatsapp": "",
+        "logo": "",
+        "titulo": "",
+        "descripcion": "",
+        "nombre": "",
+        "texto_botones": ""
+    },
+    "fondo_imagen": "",
+    "fondo_tarjeta_imagen": ""
 }
